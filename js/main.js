@@ -1,6 +1,6 @@
 // Vitalik Pepe ($VEPE) site config
 const CONTRACT_ADDRESS = '0xaaD37328b13e3b1a288ACc2431B784E0a4406207';
-const X_URL = '';
+const X_URL = 'https://x.com/VEPE_meme';
 const TELEGRAM_URL = '';
 
 const LINKS = {
